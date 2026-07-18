@@ -26,4 +26,5 @@
   
   "forwardPorts": [8080],
   "postCreateCommand": "flutter config --enable-web && flutter doctor"
+ }
 }
