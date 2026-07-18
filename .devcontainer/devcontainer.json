@@ -2,6 +2,15 @@
   "name": "Flutter Codespace",
   "image": "ghcr.io/cirruslabs/flutter:stable",
   "customizations": {
+    "codespaces": {
+    "repositories": {
+      "TU_USUARIO/REPOSITORIO_DE_CODIGO": {
+        "permissions": {
+          "contents": "write"
+        }
+      }
+    }
+  },
     "vscode": {
       "settings": {},
       "extensions": [
@@ -10,6 +19,7 @@
       ]
     }
   },
+  
   "forwardPorts": [8080],
   "postCreateCommand": "flutter config --enable-web && flutter doctor"
 }
