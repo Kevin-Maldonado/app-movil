@@ -4,7 +4,7 @@
   "customizations": {
     "codespaces": {
     "repositories": {
-      "TU_USUARIO/REPOSITORIO_DE_CODIGO": {
+      "Kevin-Maldonado/App_Movil": {
         "permissions": {
           "contents": "write"
         }
